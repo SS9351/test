@@ -11,7 +11,7 @@ import {
   ResponsiveContainer,
 } from 'recharts';
 
-const API_URL = import.meta.env.VITE_API_URL || "https://tank-monitoring-backend.onrender.com/api/status";
+const API_URL = import.meta.env.VITE_API_URL || "https://test-9ros.onrender.com/api/status";
 
 function App() {
   const [data, setData] = useState(null);
